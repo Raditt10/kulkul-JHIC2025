@@ -1,201 +1,190 @@
-# Kul-Kul: Sistem Informasi Manajemen Ekstrakurikuler
+<div align="center">
 
-![Laravel](https://img.shields.io/badge/Laravel-v10.x-FF2D20?style=flat&logo=laravel)
-![PHP](https://img.shields.io/badge/PHP-%5E8.1-777BB4?style=flat&logo=php)
-![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=flat&logo=mysql)
-![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=flat&logo=vite)
-![License](https://img.shields.io/badge/License-MIT-green)
+<img src="./.github/banner.svg" alt="Kul-Kul banner" width="100%" />
 
-**Kul-Kul** adalah aplikasi berbasis web yang dibangun untuk memodernisasi pengelolaan kegiatan ekstrakurikuler di sekolah. Aplikasi ini menggantikan sistem pencatatan manual dengan platform digital yang terintegrasi, memudahkan siswa dalam mendaftar dan admin dalam mengelola data kegiatan, anggota, serta penilaian.
+**Platform digital untuk mengelola kegiatan ekstrakurikuler sekolah, dari pendaftaran hingga laporan.**
 
-## 📌 Deskripsi Project
-Sistem ini memfasilitasi interaksi antara sekolah (Admin/Pembina) dan Siswa:
-* **Siswa** dapat melihat katalog ekstrakurikuler, mendaftar secara online, melihat jadwal, dan memantau riwayat aktivitas mereka.
-* **Admin/Pembina** memiliki kendali penuh untuk mengelola master data ekstrakurikuler, memvalidasi pendaftaran, mengatur jadwal latihan, mencatat prestasi, hingga memberikan penilaian.
+[![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=flat&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=flat&logo=php&logoColor=white)](https://www.php.net)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## 🛠️ Tech Stack
-Teknologi utama yang digunakan dalam pengembangan:
+Project kompetisi **JHIC 2025** oleh **Roundless Slayer Team**
 
-* **Backend Framework:** Laravel 10 (PHP)
-* **Frontend:** Blade Templating Engine
-* **Styling & UI:** CSS3, JavaScript (Vanilla & jQuery)
-* **Database:** MySQL
-* **Build Tool:** Vite (untuk manajemen aset CSS/JS)
-* **Server:** Apache / Nginx
+[Laporkan Bug](https://github.com/Raditt10/kulkul-JHIC2025/issues) · [Ajukan Fitur](https://github.com/Raditt10/kulkul-JHIC2025/issues)
 
-## 🚀 Fitur Utama
-
-### 👥 Halaman Siswa (User Interface)
-* **Landing Page Interaktif**: Informasi visual mengenai kegiatan sekolah.
-* **Katalog Ekstrakurikuler**: Daftar lengkap ekskul dengan deskripsi detail.
-* **Formulir Pendaftaran Online**: Proses pendaftaran anggota baru yang mudah.
-* **Dashboard Siswa**: Halaman profil, status keanggotaan, dan notifikasi.
-* **Informasi Jadwal**: Kalender kegiatan latihan rutin.
-
-### 🛡️ Dashboard Admin & Pembina
-* **Dashboard Statistik**: Ringkasan jumlah siswa, ekskul aktif, dan pendaftaran baru.
-* **Manajemen Master Data**: CRUD untuk data Ekstrakurikuler, Pembina, dan Tahun Ajaran.
-* **Validasi Pendaftaran**: Fitur untuk menerima atau menolak calon anggota baru.
-* **Manajemen Anggota**: Database lengkap siswa yang aktif di setiap ekskul.
-* **Manajemen Jadwal**: Pembuatan jadwal latihan dan event.
-* **Pencatatan Prestasi**: Input data kejuaraan yang diraih oleh ekskul.
-* **Penilaian Anggota**: Input nilai kinerja, kedisiplinan, dan keaktifan siswa.
-* **Laporan**: Rekapitulasi data untuk keperluan administrasi sekolah.
-
-## 📁 Struktur Folder Project
-Berikut adalah struktur direktori utama yang relevan dalam project ini:
-
-```text
-kul-kul/
-├── app/
-│   ├── Http/Controllers/   # Logika bisnis (AdminController, EkskulController, dll)
-│   ├── Models/             # Model Database (Ekskul, Member, Nilai, Prestasi, dll)
-├── database/
-│   ├── migrations/         # Struktur tabel database
-│   ├── seeders/            # Data dummy untuk pengujian
-├── public/
-│   ├── css/                # File style kustom
-│   ├── images/             # Aset gambar
-│   ├── js/                 # Script interaktif
-├── resources/
-│   ├── views/              # Tampilan aplikasi (Blade)
-│       ├── admin/          # View khusus Admin
-│       ├── user/           # View khusus Siswa
-├── routes/
-│   ├── web.php             # Definisi routing aplikasi
-│   └── admin.php           # Routing khusus admin
-└── .env.example            # Template konfigurasi environment
-
-```
-
-## ⚙️ Instalasi & Setup
-
-Ikuti langkah-langkah berikut untuk menjalankan project di komputer lokal (Localhost):
-
-### Prasyarat
-
-Pastikan komputer Anda sudah terinstall:
-
-* PHP >= 8.1
-* Composer
-* Node.js & NPM
-* Database MySQL (XAMPP/Laragon)
-
-### Langkah Instalasi
-
-1. **Clone Repository**
-```bash
-git clone [https://github.com/raditt10/kul-kul.git](https://github.com/raditt10/kul-kul.git)
-cd kul-kul
-
-```
-
-
-2. **Instal Dependensi Backend (Composer)**
-```bash
-composer install
-
-```
-
-
-3. **Instal Dependensi Frontend (NPM)**
-```bash
-npm install
-
-```
-
-
-4. **Konfigurasi Environment**
-Salin file `.env.example` menjadi `.env`:
-```bash
-cp .env.example .env
-
-```
-
-
-5. **Setup Database**
-Buka file `.env` dengan text editor, lalu sesuaikan konfigurasi database:
-```ini
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=nama_database_kamu  # Buat database kosong dengan nama ini di phpMyAdmin
-DB_USERNAME=root
-DB_PASSWORD=
-
-```
-
-
-6. **Generate Application Key**
-```bash
-php artisan key:generate
-
-```
-
-
-7. **Migrasi dan Seeding Data**
-Jalankan perintah ini untuk membuat tabel dan mengisi data awal (dummy):
-```bash
-php artisan migrate --seed
-
-```
-
-
-8. **Setup Storage Link**
-Agar gambar profil atau ekskul dapat diakses publik, jalankan:
-```bash
-php artisan storage:link
-
-```
-
-
-
-## 🖥️ Cara Menjalankan Project
-
-Untuk menjalankan aplikasi secara penuh, Anda perlu menjalankan dua terminal:
-
-**Terminal 1 (Laravel Server):**
-
-```bash
-php artisan serve
-
-```
-
-Server akan berjalan di: `http://127.0.0.1:8000`
-
-**Terminal 2 (Vite Build Process):**
-
-```bash
-npm run dev
-
-```
-
-Perintah ini diperlukan agar aset (CSS/JS) dapat dimuat dengan benar secara real-time.
-
-## 🔐 Environment Variable Penting
-
-Pastikan variabel berikut diatur di `.env` jika Anda menggunakan fitur upload gambar:
-
-| Key | Deskripsi |
-| --- | --- |
-| `APP_URL` | URL aplikasi (misal: `http://localhost:8000`) |
-| `FILESYSTEM_DISK` | Driver penyimpanan (gunakan `public` untuk upload gambar ekskul) |
-
-
-## 🤝 Kontribusi
-
-Kontribusi selalu terbuka! Jika Anda ingin meningkatkan fitur project ini:
-
-1. **Fork** repository ini.
-2. Buat branch fitur baru (`git checkout -b fitur-baru`).
-3. Commit perubahan Anda (`git commit -m 'Menambahkan fitur XYZ'`).
-4. Push ke branch (`git push origin fitur-baru`).
-5. Buat **Pull Request**.
-
-## 📄 Lisensi
-
-Project ini dilisensikan di bawah **MIT License**. Lihat file [LICENSE](https://www.google.com/search?q=LICENSE) untuk detail lebih lanjut.
+</div>
 
 ---
 
-© 2025 Hak cipta milik pengembang [Roundless Slayer Team]
+## Daftar Isi
+
+- [Tentang Project](#tentang-project)
+- [Fitur](#fitur)
+- [Tech Stack](#tech-stack)
+- [Struktur Project](#struktur-project)
+- [Memulai](#memulai)
+- [Menjalankan Project](#menjalankan-project)
+- [Kontribusi](#kontribusi)
+- [Lisensi](#lisensi)
+
+## Tentang Project
+
+**Kul-Kul** adalah aplikasi web untuk memodernisasi pengelolaan ekstrakurikuler di sekolah. Pencatatan manual digantikan oleh satu platform terintegrasi yang menghubungkan dua peran:
+
+- **Siswa** melihat katalog ekstrakurikuler, mendaftar secara online, mengecek jadwal, dan memantau aktivitasnya.
+- **Admin / Pembina** mengelola data ekstrakurikuler dan pembina, memvalidasi pendaftaran, mengatur jadwal, mencatat prestasi, dan menyusun laporan.
+
+## Fitur
+
+### Halaman Siswa
+
+| Fitur | Deskripsi |
+|-------|-----------|
+| **Landing Page** | Informasi visual tentang kegiatan ekstrakurikuler sekolah. |
+| **Katalog Ekstrakurikuler** | Daftar ekskul lengkap dengan deskripsi. |
+| **Pendaftaran Online** | Formulir pendaftaran anggota baru. |
+| **Jadwal Kegiatan** | Kalender latihan rutin dan event. |
+| **Profil & Teman** | Halaman profil, status keanggotaan, dan daftar teman. |
+| **Pengaturan Akun** | Ganti password dan kelola sesi login yang aktif. |
+
+### Dashboard Admin & Pembina
+
+| Fitur | Deskripsi |
+|-------|-----------|
+| **Dashboard Statistik** | Ringkasan jumlah siswa, ekskul aktif, dan pendaftaran baru. |
+| **Manajemen Ekstrakurikuler** | Tambah, ubah, dan hapus data ekstrakurikuler. |
+| **Manajemen Pembina** | Kelola data pembina tiap ekskul. |
+| **Validasi Pendaftaran** | Terima atau tolak calon anggota baru. |
+| **Data Siswa** | Daftar siswa yang aktif di setiap ekskul. |
+| **Jadwal & Prestasi** | Atur jadwal latihan dan catat kejuaraan yang diraih. |
+| **Laporan** | Rekapitulasi data untuk administrasi sekolah. |
+
+## Tech Stack
+
+| Layer | Teknologi |
+|-------|-----------|
+| Backend | Laravel 12 (PHP 8.2+) |
+| Template | Blade |
+| Styling | Tailwind CSS 4, CSS kustom |
+| Interaktivitas | JavaScript (vanilla) |
+| Build Tool | Vite 7 |
+| Database | MySQL (SQLite untuk pengembangan) |
+
+## Struktur Project
+
+```text
+kulkul-JHIC2025/
+├── app/
+│   ├── Http/Controllers/   # Auth, Ekskul, Pembina, FormPendaftaran, UserSettings, dll.
+│   └── Models/             # Ekskul, Member, Nilai, Pendaftaran, Prestasi, Pembina, User, dll.
+├── database/
+│   ├── migrations/         # Skema tabel
+│   └── seeders/            # Data contoh
+├── public/
+│   ├── css/                # Stylesheet kustom
+│   ├── images/             # Aset gambar
+│   └── js/                 # Script interaktif
+├── resources/views/
+│   ├── admin/              # Halaman admin & pembina
+│   └── user/               # Halaman siswa
+├── routes/
+│   ├── web.php             # Routing aplikasi
+│   └── admin.php           # Routing admin
+└── .env.example            # Template konfigurasi environment
+```
+
+## Memulai
+
+### Prasyarat
+
+- PHP 8.2 atau lebih baru
+- Composer
+- Node.js & npm
+- MySQL (misalnya lewat XAMPP / Laragon)
+
+### Instalasi
+
+1. **Clone repository**
+
+   ```bash
+   git clone https://github.com/Raditt10/kulkul-JHIC2025.git
+   cd kulkul-JHIC2025
+   ```
+
+2. **Install dependensi**
+
+   ```bash
+   composer install
+   npm install
+   ```
+
+3. **Siapkan environment**
+
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+4. **Atur database** di `.env`. Bawaan `.env.example` memakai SQLite; untuk MySQL, buat database kosong lalu ubah:
+
+   ```ini
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=kulkul
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+
+5. **Migrasi dan isi data contoh**
+
+   ```bash
+   php artisan migrate --seed
+   ```
+
+6. **Hubungkan storage** agar gambar yang diunggah bisa diakses publik:
+
+   ```bash
+   php artisan storage:link
+   ```
+
+## Menjalankan Project
+
+Jalankan server Laravel, queue, log, dan Vite sekaligus:
+
+```bash
+composer run dev
+```
+
+Atau jalankan terpisah di dua terminal:
+
+```bash
+php artisan serve   # http://127.0.0.1:8000
+npm run dev         # Vite untuk aset CSS/JS
+```
+
+### Environment Variable Penting
+
+| Key | Deskripsi |
+|-----|-----------|
+| `APP_URL` | URL aplikasi, misalnya `http://localhost:8000`. |
+| `FILESYSTEM_DISK` | Gunakan `public` agar upload gambar ekskul dapat diakses. |
+
+## Kontribusi
+
+1. Fork repository ini.
+2. Buat branch fitur: `git checkout -b fitur-baru`
+3. Commit perubahan: `git commit -m "feat: tambah fitur XYZ"`
+4. Push ke branch: `git push origin fitur-baru`
+5. Buka Pull Request.
+
+## Lisensi
+
+Didistribusikan di bawah lisensi MIT. Lihat [LICENSE](LICENSE) untuk detail.
+
+<div align="center">
+<sub>© 2025 Roundless Slayer Team</sub>
+</div>
