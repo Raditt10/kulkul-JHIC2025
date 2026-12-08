@@ -22,6 +22,7 @@ Project kompetisi **JHIC 2025** oleh **Roundless Slayer Team**
 ## Daftar Isi
 
 - [Tentang Project](#tentang-project)
+- [Preview](#preview)
 - [Fitur](#fitur)
 - [Tech Stack](#tech-stack)
 - [Struktur Project](#struktur-project)
@@ -36,6 +37,14 @@ Project kompetisi **JHIC 2025** oleh **Roundless Slayer Team**
 
 - **Siswa** melihat katalog ekstrakurikuler, mendaftar secara online, mengecek jadwal, dan memantau aktivitasnya.
 - **Admin / Pembina** mengelola data ekstrakurikuler dan pembina, memvalidasi pendaftaran, mengatur jadwal, mencatat prestasi, dan menyusun laporan.
+
+## Preview
+
+<div align="center">
+
+<img src="./.github/preview.svg" alt="Preview: Beranda, Daftar Ekstrakurikuler, Masuk, dan Dashboard Admin" width="100%" />
+
+</div>
 
 ## Fitur
 
